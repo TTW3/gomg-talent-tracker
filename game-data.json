@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-18",
   "character_source": "https://gomg-wiki.pages.dev/units/",
   "talent_source": "https://gomg-wiki.pages.dev/search-talent-new",
   "talent_index_source": "https://gomg-wiki.pages.dev/talent-search-index.js",
@@ -148,6 +148,27 @@
         "Skill Healing"
       ],
       "stem": "standard-s-stellar-archer"
+    },
+    {
+      "id": "char_152",
+      "name_en": "Heartstring Messenger (Standard)",
+      "source_id": "M52302",
+      "icon": "https://gomg-wiki.pages.dev/assets/icons/Header/M52302.png",
+      "rarity": "Orange",
+      "role": "Archer",
+      "type": "Divine",
+      "element": "Light",
+      "terrain": "Forest",
+      "variant": "Standard",
+      "base_id": "Heartstring Messenger",
+      "source": "standard-s-heartstring-messenger",
+      "kind": "standard",
+      "archetypes": [
+        "Basic ATK DMG",
+        "Fortitude",
+        "Skill Healing"
+      ],
+      "stem": "standard-s-heartstring-messenger"
     },
     {
       "id": "char_021",
@@ -3081,6 +3102,28 @@
       "stem": "alter-s-demon-hunt-silent-hunter"
     },
     {
+      "id": "alter_M12211_001",
+      "name_en": "Idol Desert Dancer (Alter)",
+      "source_id": "M12211_001",
+      "icon": "https://gomg-wiki.pages.dev/assets/icons/Header/M12211_001.png",
+      "rarity": "Orange",
+      "role": "Archer",
+      "type": "Spirit",
+      "element": "Light",
+      "terrain": "Forest",
+      "variant": "Alter",
+      "base_id": "Desert Dancer",
+      "source": "alter-s-idol-desert-dancer",
+      "kind": "alter",
+      "archetypes": [
+        "Extra Action",
+        "Follow-up DMG",
+        "Fortitude",
+        "Skill Healing"
+      ],
+      "stem": "alter-s-idol-desert-dancer"
+    },
+    {
       "id": "alter_M12301_001",
       "name_en": "Frostbound Harpy Princess (Alter)",
       "source_id": "M12301_001",
@@ -3301,6 +3344,26 @@
         "Skill DMG"
       ],
       "stem": "alter-s-bunny-grand-magician"
+    },
+    {
+      "id": "alter_M13305_001",
+      "name_en": "Idol Grand Magician (Alter)",
+      "source_id": "M13305_001",
+      "icon": "https://gomg-wiki.pages.dev/assets/icons/Header/M13305_001.png",
+      "rarity": "Orange",
+      "role": "Mage",
+      "type": "Spirit",
+      "element": "Light",
+      "terrain": "Forest",
+      "variant": "Alter",
+      "base_id": "Grand Magician",
+      "source": "alter-s-idol-grand-magician",
+      "kind": "alter",
+      "archetypes": [
+        "Fortitude",
+        "Skill DMG"
+      ],
+      "stem": "alter-s-idol-grand-magician"
     },
     {
       "id": "alter_M13306_000",
@@ -3564,6 +3627,27 @@
         "Shield"
       ],
       "stem": "alter-s-pale-shadow-dragoness"
+    },
+    {
+      "id": "alter_M11302_001",
+      "name_en": "Idol Shadow Dragoness (Alter)",
+      "source_id": "M11302_001",
+      "icon": "https://gomg-wiki.pages.dev/assets/icons/Header/M11302_001.png",
+      "rarity": "Orange",
+      "role": "Warrior",
+      "type": "Spirit",
+      "element": "Light",
+      "terrain": "Forest",
+      "variant": "Alter",
+      "base_id": "Shadow Dragoness",
+      "source": "alter-s-idol-shadow-dragoness",
+      "kind": "alter",
+      "archetypes": [
+        "Fortitude",
+        "Inspire",
+        "Skill DMG"
+      ],
+      "stem": "alter-s-idol-shadow-dragoness"
     },
     {
       "id": "alter_M11303_002",
@@ -4134,6 +4218,26 @@
       "stem": "alter-a-priest-zhaocai"
     },
     {
+      "id": "alter_M14207_000",
+      "name_en": "Idol Botanist (Alter)",
+      "source_id": "M14207_000",
+      "icon": "https://gomg-wiki.pages.dev/assets/icons/Header/M14207_000.png",
+      "rarity": "Purple",
+      "role": "Priest",
+      "type": "Spirit",
+      "element": "Light",
+      "terrain": "Forest",
+      "variant": "Alter",
+      "base_id": "Botanist",
+      "source": "alter-a-idol-botanist",
+      "kind": "alter",
+      "archetypes": [
+        "Fortitude",
+        "Skill Healing"
+      ],
+      "stem": "alter-a-idol-botanist"
+    },
+    {
       "id": "alter_M11201_000",
       "name_en": "Nightmare Hunter Brave (Alter)",
       "source_id": "M11201_000",
@@ -4213,6 +4317,26 @@
         "Soothe"
       ],
       "stem": "alter-a-swimsuit-minotaur-blade"
+    },
+    {
+      "id": "alter_M13205_000",
+      "name_en": "Idol Jungle Hunter (Alter)",
+      "source_id": "M13205_000",
+      "icon": "https://gomg-wiki.pages.dev/assets/icons/Header/M13205_000.png",
+      "rarity": "Purple",
+      "role": "Warrior",
+      "type": "Spirit",
+      "element": "Light",
+      "terrain": "Forest",
+      "variant": "Alter",
+      "base_id": "Jungle Hunter",
+      "source": "alter-a-idol-jungle-hunter",
+      "kind": "alter",
+      "archetypes": [
+        "Fortitude",
+        "Skill DMG"
+      ],
+      "stem": "alter-a-idol-jungle-hunter"
     },
     {
       "id": "alter_M21201_002",
@@ -9041,7 +9165,7 @@
       "id": "talent_245",
       "name_en": "Dying Stars",
       "name_cn": "星光泯灭",
-      "effect_en": "[CN: 造成泯灭层数+4],[CN: 每名敌方目标目标使效果额外+1。]",
+      "effect_en": "Apply +4 Decay stacks. Effect +1 for each enemy.",
       "effect_cn": "造成泯灭层数+4，每名敌方目标目标使效果额外+1。",
       "tiers": [
         "Orange",
@@ -9079,7 +9203,7 @@
         ]
       },
       "name_source": "星光泯灭",
-      "description_en": "Deal +4 Annihilation stacks; increase this effect by 1 per enemy target.",
+      "description_en": "Apply +4 Decay stacks. Effect +1 for each enemy.",
       "rank": "Orange",
       "origin": "gomg-wiki-search-index",
       "legacy_source_id": "TF16001_004"
@@ -12595,7 +12719,7 @@
       "id": "talent_336",
       "name_en": "Innate Bloodthirst",
       "name_cn": "嗜血本能",
-      "effect_en": "[CN: 释放技能时每获得10点生命使自身造成失去生命额外+1。]",
+      "effect_en": "Deal +1 HP Loss per 10 HP gained when casting skills.",
       "effect_cn": "释放技能时每获得10点生命使自身造成失去生命额外+1。",
       "tiers": [
         "Orange",
@@ -12627,7 +12751,7 @@
         ]
       },
       "name_source": "嗜血本能",
-      "description_en": "When casting a Skill, deal +1 HP Loss per 10 HP gained.",
+      "description_en": "Deal +1 HP Loss per 10 HP gained when casting skills.",
       "rank": "Orange",
       "origin": "gomg-wiki-search-index",
       "legacy_source_id": "TF16402_004"
@@ -14583,7 +14707,7 @@
       "id": "talent_392",
       "name_en": "Multicast",
       "name_cn": "多重施法",
-      "effect_en": "+2 Multi-hit skill hits but deal -50% skill DMG.",
+      "effect_en": "+2 Multi-hit attack skill hits but deal -50% skill DMG.",
       "effect_cn": "多段技能攻击次数+2，但造成技能伤害-50%。",
       "tiers": [
         "Orange",
@@ -14612,7 +14736,7 @@
         ]
       },
       "name_source": "多重施法",
-      "description_en": "+2 Multi-hit skill hits but deal -50% skill DMG.",
+      "description_en": "+2 Multi-hit attack skill hits but deal -50% skill DMG.",
       "rank": "Orange",
       "origin": "gomg-wiki-search-index",
       "legacy_source_id": "TF10205_004"
@@ -18492,7 +18616,7 @@
       "id": "talent_499",
       "name_en": "Status Reset",
       "name_cn": "状态刷新",
-      "effect_en": "[CN: 回合开始前使自身获得当前损伤50%的生命。]",
+      "effect_en": "Restore 50% of current HP lost at turn start.",
       "effect_cn": "回合开始前使自身获得当前损伤50%的生命。",
       "tiers": [
         "Orange"
@@ -18512,7 +18636,7 @@
         ]
       },
       "name_source": "状态刷新",
-      "description_en": "Before the turn starts, gain HP equal to 50% of current Damage Taken.",
+      "description_en": "Restore 50% of current HP lost at turn start.",
       "rank": "Orange",
       "origin": "gomg-wiki-search-index",
       "legacy_source_id": "TF15904_004"
@@ -19926,7 +20050,7 @@
       "id": "talent_536",
       "name_en": "Twin Moons",
       "name_cn": "双月齐舞",
-      "effect_en": "+1 single-target skill targets.",
+      "effect_en": "+1 single-target attack skill targets.",
       "effect_cn": "单体技能攻击目标+1。",
       "tiers": [
         "Orange"
@@ -19949,7 +20073,7 @@
         ]
       },
       "name_source": "双月齐舞",
-      "description_en": "+1 single-target skill targets.",
+      "description_en": "+1 single-target attack skill targets.",
       "rank": "Orange",
       "origin": "gomg-wiki-search-index",
       "legacy_source_id": "TF01039"
@@ -21068,6 +21192,1429 @@
       "rank": "Orange",
       "origin": "gomg-wiki-search-index",
       "legacy_source_id": "TF01071"
+    },
+    {
+      "id": "talent_038",
+      "name_en": " 以多欺少",
+      "name_cn": "以多欺少",
+      "effect_en": "[CN: 造成负面状态层数+2],[CN: 对友方数量未满目标效果额外+2。]",
+      "effect_cn": "造成负面状态层数+2，对友方数量未满目标效果额外+2。",
+      "tiers": [
+        "Orange",
+        "Purple"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: [CN: 捣蛋鬼]",
+      "source_value": "[CN: 捣蛋鬼]",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Purple": [
+          "1",
+          "1",
+          "0"
+        ],
+        "Orange": [
+          "2",
+          "2",
+          "0"
+        ]
+      },
+      "name_source": "以多欺少",
+      "description_en": " 造成负面状态层数+2], 对友方数量未满目标效果额外+2。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF18103_004"
+    },
+    {
+      "id": "talent_039",
+      "name_en": " 千金散尽",
+      "name_cn": "千金散尽",
+      "effect_en": "[CN: 自身战败后使敌方全体目标幸运-8。]",
+      "effect_cn": "自身战败后使敌方全体目标幸运-8。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: [CN: 聚宝之灵]",
+      "source_value": "[CN: 聚宝之灵]",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "8",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "千金散尽",
+      "description_en": " 自身战败后使敌方全体目标幸运-8。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF18005_004"
+    },
+    {
+      "id": "talent_040",
+      "name_en": " 厄运退避",
+      "name_cn": "厄运退避",
+      "effect_en": "[CN: 友方数量+4],[CN: 受到负面状态层数-4。]",
+      "effect_cn": "友方数量+4，受到负面状态层数-4。",
+      "tiers": [
+        "Orange",
+        "Purple"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: [CN: 祥瑞]",
+      "source_value": "[CN: 祥瑞]",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Purple": [
+          "2",
+          "2",
+          "0"
+        ],
+        "Orange": [
+          "4",
+          "4",
+          "0"
+        ]
+      },
+      "name_source": "厄运退避",
+      "description_en": " 友方数量+4], 受到负面状态层数-4。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17902_004"
+    },
+    {
+      "id": "talent_042",
+      "name_en": " 大声哭闹",
+      "name_cn": "大声哭闹",
+      "effect_en": "[CN: 回合开始前使自身失去50%的当前韧性],[CN: 本次每失去10点韧性使友方数量+1。]",
+      "effect_cn": "回合开始前使自身失去50%的当前韧性，本次每失去10点韧性使友方数量+1。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: [CN: 捣蛋鬼]",
+      "source_value": "[CN: 捣蛋鬼]",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "50",
+          "10",
+          "1"
+        ]
+      },
+      "name_source": "大声哭闹",
+      "description_en": " 回合开始前使自身失去50%的当前韧性], 本次每失去10点韧性使友方数量+1。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF18104_004"
+    },
+    {
+      "id": "talent_044",
+      "name_en": " 天命反噬",
+      "name_cn": "天命反噬",
+      "effect_en": "[CN: 满友方数量时使自身造成反击次数+2。]",
+      "effect_cn": "满友方数量时使自身造成反击次数+2。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: [CN: 祥瑞]",
+      "source_value": "[CN: 祥瑞]",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "2",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "天命反噬",
+      "description_en": " 满友方数量时使自身造成反击次数+2。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17904_004"
+    },
+    {
+      "id": "talent_045",
+      "name_en": " 宝气冲霄",
+      "name_cn": "宝气冲霄",
+      "effect_en": "[CN: 幸运每高于目标10点使自身对其造成全部伤害+1。]",
+      "effect_cn": "幸运每高于目标10点使自身对其造成全部伤害+1。",
+      "tiers": [
+        "Orange",
+        "Purple"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: [CN: 聚宝之灵]",
+      "source_value": "[CN: 聚宝之灵]",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Purple": [
+          "20",
+          "1",
+          "0"
+        ],
+        "Orange": [
+          "10",
+          "1",
+          "0"
+        ]
+      },
+      "name_source": "宝气冲霄",
+      "description_en": " 幸运每高于目标10点使自身对其造成全部伤害+1。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF18002_004"
+    },
+    {
+      "id": "talent_046",
+      "name_en": " 岁岁团圆",
+      "name_cn": "岁岁团圆",
+      "effect_en": "[CN: 每10点友方数量使友方全体目标受到全部伤害-1。]",
+      "effect_cn": "每10点友方数量使友方全体目标受到全部伤害-1。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Exclusive",
+      "source_label": "Exclusive (M13311)",
+      "source_value": "M13311",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "10",
+          "1",
+          "0"
+        ]
+      },
+      "name_source": "岁岁团圆",
+      "description_en": " 每10点友方数量使友方全体目标受到全部伤害-1。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF01075"
+    },
+    {
+      "id": "talent_048",
+      "name_en": " 恍恍惚惚",
+      "name_cn": "恍恍惚惚",
+      "effect_en": "[CN: 敌方每触发2次灼烧使自身造成技能伤害+1。]",
+      "effect_cn": "敌方每触发2次灼烧使自身造成技能伤害+1。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Exclusive",
+      "source_label": "Exclusive (M51303_002)",
+      "source_value": "M51303_002",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [
+        "Single-target",
+        "Multi-target",
+        "Single-hit",
+        "Multi-hit",
+        "技能伤害",
+        "造成技能"
+      ],
+      "tier_values": {
+        "Orange": [
+          "2",
+          "1",
+          "0"
+        ]
+      },
+      "name_source": "恍恍惚惚",
+      "description_en": " 敌方每触发2次灼烧使自身造成技能伤害+1。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF01036_001"
+    },
+    {
+      "id": "talent_049",
+      "name_en": " 损人利己",
+      "name_cn": "损人利己",
+      "effect_en": "[CN: 回合开始前使敌方友方数量-6],[CN: 自身获得4点魔力。]",
+      "effect_cn": "回合开始前使敌方友方数量-6，自身获得4点魔力。",
+      "tiers": [
+        "Orange",
+        "Purple"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: [CN: 捣蛋鬼]",
+      "source_value": "[CN: 捣蛋鬼]",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Purple": [
+          "3",
+          "2",
+          "0"
+        ],
+        "Orange": [
+          "6",
+          "4",
+          "0"
+        ]
+      },
+      "name_source": "损人利己",
+      "description_en": " 回合开始前使敌方友方数量-6], 自身获得4点魔力。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF18102_004"
+    },
+    {
+      "id": "talent_050",
+      "name_en": " 散财消灾",
+      "name_cn": "散财消灾",
+      "effect_en": "[CN: 释放技能后使敌方全体目标幸运-4。]",
+      "effect_cn": "释放技能后使敌方全体目标幸运-4。",
+      "tiers": [
+        "Orange",
+        "Purple",
+        "Blue",
+        "Green"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: [CN: 聚宝之灵]",
+      "source_value": "[CN: 聚宝之灵]",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [
+        "Single-target",
+        "Multi-target",
+        "Single-hit",
+        "Multi-hit",
+        "释放技能"
+      ],
+      "tier_values": {
+        "Green": [
+          "1",
+          "0",
+          "0"
+        ],
+        "Blue": [
+          "2",
+          "0",
+          "0"
+        ],
+        "Purple": [
+          "3",
+          "0",
+          "0"
+        ],
+        "Orange": [
+          "4",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "散财消灾",
+      "description_en": " 释放技能后使敌方全体目标幸运-4。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF18001_004"
+    },
+    {
+      "id": "talent_051",
+      "name_en": " 狐假虎威",
+      "name_cn": "狐假虎威",
+      "effect_en": "[CN: 满友方数量时使自身造成全部伤害+20。]",
+      "effect_cn": "满友方数量时使自身造成全部伤害+20。",
+      "tiers": [
+        "Orange",
+        "Purple",
+        "Blue",
+        "Green"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: [CN: 捣蛋鬼]",
+      "source_value": "[CN: 捣蛋鬼]",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Green": [
+          "5",
+          "0",
+          "0"
+        ],
+        "Blue": [
+          "10",
+          "0",
+          "0"
+        ],
+        "Purple": [
+          "15",
+          "0",
+          "0"
+        ],
+        "Orange": [
+          "20",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "狐假虎威",
+      "description_en": " 满友方数量时使自身造成全部伤害+20。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF18101_004"
+    },
+    {
+      "id": "talent_053",
+      "name_en": " 瑞气盈门",
+      "name_cn": "瑞气盈门",
+      "effect_en": "[CN: 双方友方数量+16。]",
+      "effect_cn": "双方友方数量+16。",
+      "tiers": [
+        "Orange",
+        "Purple"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: [CN: 祥瑞]",
+      "source_value": "[CN: 祥瑞]",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Purple": [
+          "8",
+          "0",
+          "0"
+        ],
+        "Orange": [
+          "16",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "瑞气盈门",
+      "description_en": " 双方友方数量+16。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17903_004"
+    },
+    {
+      "id": "talent_055",
+      "name_en": " 祥云绕身",
+      "name_cn": "祥云绕身",
+      "effect_en": "[CN: 每5点友方数量使自身造成全部伤害+1。]",
+      "effect_cn": "每5点友方数量使自身造成全部伤害+1。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: [CN: 祥瑞]",
+      "source_value": "[CN: 祥瑞]",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "5",
+          "1",
+          "0"
+        ]
+      },
+      "name_source": "祥云绕身",
+      "description_en": " 每5点友方数量使自身造成全部伤害+1。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17905_004"
+    },
+    {
+      "id": "talent_056",
+      "name_en": " 福泽绵延",
+      "name_cn": "福泽绵延",
+      "effect_en": "[CN: 行动结束后如果满友方数量则使友方其他目标幸运+4。]",
+      "effect_cn": "行动结束后如果满友方数量则使友方其他目标幸运+4。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Exclusive",
+      "source_label": "Exclusive (M14203_001)",
+      "source_value": "M14203_001",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "4",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "福泽绵延",
+      "description_en": " 行动结束后如果满友方数量则使友方其他目标幸运+4。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF00015_000"
+    },
+    {
+      "id": "talent_057",
+      "name_en": " 福运天成",
+      "name_cn": "福运天成",
+      "effect_en": "[CN: 达到100级后使友方数量+8],[CN: 幸运+16。]",
+      "effect_cn": "达到100级后使友方数量+8，幸运+16。",
+      "tiers": [
+        "Orange",
+        "Purple",
+        "Blue",
+        "Green"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: [CN: 祥瑞]",
+      "source_value": "[CN: 祥瑞]",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Green": [
+          "100",
+          "2",
+          "4"
+        ],
+        "Blue": [
+          "100",
+          "4",
+          "8"
+        ],
+        "Purple": [
+          "100",
+          "6",
+          "12"
+        ],
+        "Orange": [
+          "100",
+          "8",
+          "16"
+        ]
+      },
+      "name_source": "福运天成",
+      "description_en": " 达到100级后使友方数量+8], 幸运+16。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17901_004"
+    },
+    {
+      "id": "talent_058",
+      "name_en": " 积累人脉",
+      "name_cn": "积累人脉",
+      "effect_en": "[CN: 每15点友方数量使友方全体目标获得生命+1。]",
+      "effect_cn": "每15点友方数量使友方全体目标获得生命+1。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Exclusive",
+      "source_label": "Exclusive (M23202_000)",
+      "source_value": "M23202_000",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "15",
+          "1",
+          "0"
+        ]
+      },
+      "name_source": "积累人脉",
+      "description_en": " 每15点友方数量使友方全体目标获得生命+1。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF00022_000"
+    },
+    {
+      "id": "talent_059",
+      "name_en": " 聚宝纳财",
+      "name_cn": "聚宝纳财",
+      "effect_en": "[CN: 每4点友方数量使自身幸运+1。]",
+      "effect_cn": "每4点友方数量使自身幸运+1。",
+      "tiers": [
+        "Orange",
+        "Purple"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: [CN: 聚宝之灵]",
+      "source_value": "[CN: 聚宝之灵]",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Purple": [
+          "8",
+          "1",
+          "0"
+        ],
+        "Orange": [
+          "4",
+          "1",
+          "0"
+        ]
+      },
+      "name_source": "聚宝纳财",
+      "description_en": " 每4点友方数量使自身幸运+1。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF18003_004"
+    },
+    {
+      "id": "talent_060",
+      "name_en": " 脸皮超厚",
+      "name_cn": "脸皮超厚",
+      "effect_en": "[CN: 每4点友方数量使自身失去生命-1。]",
+      "effect_cn": "每4点友方数量使自身失去生命-1。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: [CN: 捣蛋鬼]",
+      "source_value": "[CN: 捣蛋鬼]",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "4",
+          "1",
+          "0"
+        ]
+      },
+      "name_source": "脸皮超厚",
+      "description_en": " 每4点友方数量使自身失去生命-1。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF18105_004"
+    },
+    {
+      "id": "talent_061",
+      "name_en": " 财源广进",
+      "name_cn": "财源广进",
+      "effect_en": "[CN: 战斗开始前获得友方数量上限20%的友方数量。]",
+      "effect_cn": "战斗开始前获得友方数量上限20%的友方数量。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Exclusive",
+      "source_label": "Exclusive (M34301_001)",
+      "source_value": "M34301_001",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "20",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "财源广进",
+      "description_en": " 战斗开始前获得友方数量上限20%的友方数量。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF01048_001"
+    },
+    {
+      "id": "talent_062",
+      "name_en": " 金玉满堂",
+      "name_cn": "金玉满堂",
+      "effect_en": "[CN: 行动结束后如果满友方数量则使友方全体目标获得2点魔力。]",
+      "effect_cn": "行动结束后如果满友方数量则使友方全体目标获得2点魔力。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: [CN: 聚宝之灵]",
+      "source_value": "[CN: 聚宝之灵]",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "2",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "金玉满堂",
+      "description_en": " 行动结束后如果满友方数量则使友方全体目标获得2点魔力。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF18004_004"
+    },
+    {
+      "id": "talent_063",
+      "name_en": "All Together",
+      "name_cn": "万众一心",
+      "effect_en": "[CN: 满友方数量时使自身造成单体单段技能次数+1。]",
+      "effect_cn": "满友方数量时使自身造成单体单段技能次数+1。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Exclusive",
+      "source_label": "Exclusive (M51302_002)",
+      "source_value": "M51302_002",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [
+        "Single-hit",
+        "单段技能"
+      ],
+      "tier_values": {
+        "Orange": [
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "万众一心",
+      "description_en": " 满友方数量时使自身造成单体单段技能次数+1。",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF01035_000"
+    },
+    {
+      "id": "talent_064",
+      "name_en": "Consistent",
+      "name_cn": "始终如一",
+      "effect_en": "During consecutive Basic Attacks, for every 1 Follow-Up attacks dealt last time, self's Follow-Up damage +2.",
+      "effect_cn": "连续普通攻击时上次每造成1次追击使自身造成追击伤害+2。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Exclusive",
+      "source_label": "Exclusive (Idol Desert Dancer)",
+      "source_value": "M12211_001",
+      "exclusive_name": "Idol Desert Dancer",
+      "exclusive_name_cn": "偶像荒漠舞姬",
+      "icon": "assets/icons/RoleCard/MD12211_001.png",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "1",
+          "2",
+          "0"
+        ]
+      },
+      "name_source": "始终如一",
+      "description_en": "During consecutive Basic Attacks, for every 1 Follow-Up attacks dealt last time, self's Follow-Up damage +2.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF01038_001"
+    },
+    {
+      "id": "talent_066",
+      "name_en": "Desperate Endurance",
+      "name_cn": "死命强撑",
+      "effect_en": "On the first turn, when taking lethal damage, retain 1 HP, but in subsequent turns Total DMG dealt and HP Loss -50%.",
+      "effect_cn": "首回合受到致命伤害时保留1点生命，但后续回合造成全部伤害和失去生命-50%。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: Phantom Sound Cat",
+      "source_value": "Phantom Sound Cat",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "50",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "死命强撑",
+      "description_en": "On the first turn, when taking lethal damage, retain 1 HP, but in subsequent turns Total DMG dealt and HP Loss -50%.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17604_004"
+    },
+    {
+      "id": "talent_067",
+      "name_en": "Dreamy Starlight",
+      "name_cn": "梦幻星光",
+      "effect_en": "Multi-hit skill attack count +4, but self cannot deal Skill DMG.",
+      "effect_cn": "造成多段技能攻击次数+4，但自身无法造成技能伤害。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Exclusive",
+      "source_label": "Exclusive (Idol Shadow Dragoness)",
+      "source_value": "M11302_001",
+      "exclusive_name": "Idol Shadow Dragoness",
+      "exclusive_name_cn": "偶像幽暗龙女",
+      "icon": "assets/icons/RoleCard/MD11302_001.png",
+      "tags": [
+        "Multi-hit",
+        "多段技能"
+      ],
+      "tier_values": {
+        "Orange": [
+          "4",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "梦幻星光",
+      "description_en": "Multi-hit skill attack count +4, but self cannot deal Skill DMG.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF01024_001"
+    },
+    {
+      "id": "talent_068",
+      "name_en": "Emotional Outburst",
+      "name_cn": "情绪爆发",
+      "effect_en": "When at max Toughness, self's Total DMG +50%.",
+      "effect_cn": "满韧性时自身造成全部伤害+50%。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Exclusive",
+      "source_label": "Exclusive (Idol Jungle Hunter)",
+      "source_value": "M13205_000",
+      "exclusive_name": "Idol Jungle Hunter",
+      "exclusive_name_cn": "偶像丛林猎手",
+      "icon": "assets/icons/RoleCard/MD13205_000.png",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "50",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "情绪爆发",
+      "description_en": "When at max Toughness, self's Total DMG +50%.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF00044_000"
+    },
+    {
+      "id": "talent_069",
+      "name_en": "Far-Reaching Fame",
+      "name_cn": "声名远扬",
+      "effect_en": "After reaching level 100, self's applied Fortitude stacks +4 and applied Inspire stacks +2.",
+      "effect_cn": "达到100级后使自身造成坚韧层数+4，造成鼓舞层数+2。",
+      "tiers": [
+        "Orange",
+        "Purple",
+        "Blue",
+        "Green"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: Starlight Dragon",
+      "source_value": "Starlight Dragon",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Green": [
+          "100",
+          "1",
+          "1"
+        ],
+        "Blue": [
+          "100",
+          "2",
+          "1"
+        ],
+        "Purple": [
+          "100",
+          "3",
+          "1"
+        ],
+        "Orange": [
+          "100",
+          "4",
+          "2"
+        ]
+      },
+      "name_source": "声名远扬",
+      "description_en": "After reaching level 100, self's applied Fortitude stacks +4 and applied Inspire stacks +2.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17801_004"
+    },
+    {
+      "id": "talent_070",
+      "name_en": "Full of Confidence",
+      "name_cn": "信心满满",
+      "effect_en": "For every 10 points of Toughness cap, self's Total DMG +1.",
+      "effect_cn": "每拥有10点韧性上限使自身造成全部伤害+1。",
+      "tiers": [
+        "Orange",
+        "Purple"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: Dancing Rabbit",
+      "source_value": "Dancing Rabbit",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Purple": [
+          "20",
+          "1",
+          "0"
+        ],
+        "Orange": [
+          "10",
+          "1",
+          "0"
+        ]
+      },
+      "name_source": "信心满满",
+      "description_en": "For every 10 points of Toughness cap, self's Total DMG +1.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17703_004"
+    },
+    {
+      "id": "talent_071",
+      "name_en": "Graceful Footwork",
+      "name_cn": "飘逸舞步",
+      "effect_en": "At high Toughness, self's received Counter count -5.",
+      "effect_cn": "高韧性时自身受到反击次数-5。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: Dancing Rabbit",
+      "source_value": "Dancing Rabbit",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "5",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "飘逸舞步",
+      "description_en": "At high Toughness, self's received Counter count -5.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17704_004"
+    },
+    {
+      "id": "talent_073",
+      "name_en": "Malicious Cuteness",
+      "name_cn": "恶意卖萌",
+      "effect_en": "At max Toughness, all enemies' received Total DMG +8.",
+      "effect_cn": "满韧性时使敌方全体目标受到全部伤害+8。",
+      "tiers": [
+        "Orange",
+        "Purple",
+        "Blue",
+        "Green"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: Dancing Rabbit",
+      "source_value": "Dancing Rabbit",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Green": [
+          "2",
+          "0",
+          "0"
+        ],
+        "Blue": [
+          "4",
+          "0",
+          "0"
+        ],
+        "Purple": [
+          "6",
+          "0",
+          "0"
+        ],
+        "Orange": [
+          "8",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "恶意卖萌",
+      "description_en": "At max Toughness, all enemies' received Total DMG +8.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17701_004"
+    },
+    {
+      "id": "talent_075",
+      "name_en": "Melodious Clear Tone",
+      "name_cn": "清音悠扬",
+      "effect_en": "When having Precision, self's Attack Range +2.",
+      "effect_cn": "拥有精准时使自身攻击距离+2。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: Phantom Sound Cat",
+      "source_value": "Phantom Sound Cat",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "2",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "清音悠扬",
+      "description_en": "When having Precision, self's Attack Range +2.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17605_004"
+    },
+    {
+      "id": "talent_076",
+      "name_en": "Mind Healing",
+      "name_cn": "心灵治愈",
+      "effect_en": "After applying healing, target's Toughness cap +2; against non-self targets, the effect is additionally +2.",
+      "effect_cn": "造成恢复后使目标韧性上限+2，对非自身目标效果额外+2。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Exclusive",
+      "source_label": "Exclusive (Idol Botanist)",
+      "source_value": "M14207_000",
+      "exclusive_name": "Idol Botanist",
+      "exclusive_name_cn": "偶像植物学者",
+      "icon": "assets/icons/RoleCard/MD14207_000.png",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "2",
+          "2",
+          "0"
+        ]
+      },
+      "name_source": "心灵治愈",
+      "description_en": "After applying healing, target's Toughness cap +2; against non-self targets, the effect is additionally +2.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF00045_000"
+    },
+    {
+      "id": "talent_077",
+      "name_en": "Moving Song",
+      "name_cn": "动人歌声",
+      "effect_en": "Before turn start, self's Toughness cap +16, and after action, self gains 4 stacks of Fortitude.",
+      "effect_cn": "回合开始前使自身韧性上限+16，并在行动结束后使自身获得4层坚韧。",
+      "tiers": [
+        "Orange",
+        "Purple",
+        "Blue",
+        "Green"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: Phantom Sound Cat",
+      "source_value": "Phantom Sound Cat",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Green": [
+          "4",
+          "1",
+          "0"
+        ],
+        "Blue": [
+          "8",
+          "2",
+          "0"
+        ],
+        "Purple": [
+          "12",
+          "3",
+          "0"
+        ],
+        "Orange": [
+          "16",
+          "4",
+          "0"
+        ]
+      },
+      "name_source": "动人歌声",
+      "description_en": "Before turn start, self's Toughness cap +16, and after action, self gains 4 stacks of Fortitude.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17601_004"
+    },
+    {
+      "id": "talent_078",
+      "name_en": "Optimism",
+      "name_cn": "乐观主义",
+      "effect_en": "Received Total DMG -20; after being attacked, received Total DMG this turn +1.",
+      "effect_cn": "受到全部伤害-20，受到攻击后使本回合自身受到全部伤害+1。",
+      "tiers": [
+        "Orange",
+        "Purple"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: Dancing Rabbit",
+      "source_value": "Dancing Rabbit",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Purple": [
+          "10",
+          "1",
+          "0"
+        ],
+        "Orange": [
+          "20",
+          "1",
+          "0"
+        ]
+      },
+      "name_source": "乐观主义",
+      "description_en": "Received Total DMG -20; after being attacked, received Total DMG this turn +1.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17702_004"
+    },
+    {
+      "id": "talent_079",
+      "name_en": "Persevering",
+      "name_cn": "锲而不舍",
+      "effect_en": "For every 5 Toughness lost, self's Toughness cap +1.",
+      "effect_cn": "每失去5点韧性使自身韧性上限+1。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Exclusive",
+      "source_label": "Exclusive (Heartstring Messenger)",
+      "source_value": "M52302",
+      "exclusive_name": "Heartstring Messenger",
+      "exclusive_name_cn": "心弦使者",
+      "icon": "assets/icons/RoleCard/MD52302.png",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "5",
+          "1",
+          "0"
+        ]
+      },
+      "name_source": "锲而不舍",
+      "description_en": "For every 5 Toughness lost, self's Toughness cap +1.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF01074"
+    },
+    {
+      "id": "talent_080",
+      "name_en": "Powerful Aura",
+      "name_cn": "强大气场",
+      "effect_en": "All targets on both sides gain +4 Fortitude stacks.",
+      "effect_cn": "双方全体目标获得坚韧层数+4。",
+      "tiers": [
+        "Orange",
+        "Purple"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: Starlight Dragon",
+      "source_value": "Starlight Dragon",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Purple": [
+          "2",
+          "0",
+          "0"
+        ],
+        "Orange": [
+          "4",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "强大气场",
+      "description_en": "All targets on both sides gain +4 Fortitude stacks.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17803_004"
+    },
+    {
+      "id": "talent_081",
+      "name_en": "Psychedelic Voice",
+      "name_cn": "迷幻声线",
+      "effect_en": "Allied targets with high Toughness receive -2 Follow-Up attacks.",
+      "effect_cn": "友方高韧性目标受到追击次数-2。",
+      "tiers": [
+        "Orange",
+        "Purple"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: Phantom Sound Cat",
+      "source_value": "Phantom Sound Cat",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Purple": [
+          "1",
+          "0",
+          "0"
+        ],
+        "Orange": [
+          "2",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "迷幻声线",
+      "description_en": "Allied targets with high Toughness receive -2 Follow-Up attacks.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17603_004"
+    },
+    {
+      "id": "talent_082",
+      "name_en": "Rising Excitement",
+      "name_cn": "气氛高涨",
+      "effect_en": "When all enemies have high Toughness, self's Follow-Up count +2.",
+      "effect_cn": "当敌方全体目标高韧性时使自身造成追击次数+2。",
+      "tiers": [
+        "Orange",
+        "Purple"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: Phantom Sound Cat",
+      "source_value": "Phantom Sound Cat",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Purple": [
+          "1",
+          "0",
+          "0"
+        ],
+        "Orange": [
+          "2",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "气氛高涨",
+      "description_en": "When all enemies have high Toughness, self's Follow-Up count +2.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17602_004"
+    },
+    {
+      "id": "talent_083",
+      "name_en": "Shining Dragon Scales",
+      "name_cn": "闪耀龙鳞",
+      "effect_en": "Gain +4 Toughness and +4 non-debuff status stacks.",
+      "effect_cn": "获得韧性+4，获得非负面状态层数+4。",
+      "tiers": [
+        "Orange",
+        "Purple"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: Starlight Dragon",
+      "source_value": "Starlight Dragon",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Purple": [
+          "2",
+          "2",
+          "0"
+        ],
+        "Orange": [
+          "4",
+          "4",
+          "0"
+        ]
+      },
+      "name_source": "闪耀龙鳞",
+      "description_en": "Gain +4 Toughness and +4 non-debuff status stacks.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17802_004"
+    },
+    {
+      "id": "talent_084",
+      "name_en": "Soul-Stirring",
+      "name_cn": "直击灵魂",
+      "effect_en": "When casting a multi-hit skill, if no damage is dealt, each hit of this skill applies +1 to all status stacks.",
+      "effect_cn": "释放多段技能时如果没有造成伤害，则使本次技能每段造成全部状态层数+1。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: Starlight Dragon",
+      "source_value": "Starlight Dragon",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [
+        "Multi-hit",
+        "多段技能"
+      ],
+      "tier_values": {
+        "Orange": [
+          "1",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "直击灵魂",
+      "description_en": "When casting a multi-hit skill, if no damage is dealt, each hit of this skill applies +1 to all status stacks.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17804_004"
+    },
+    {
+      "id": "talent_085",
+      "name_en": "Superstar Entrance",
+      "name_cn": "巨星登场",
+      "effect_en": "Before turn start, all targets on both sides gain Fortitude stacks equal to 25% of their Toughness cap.",
+      "effect_cn": "回合开始前使双方全体目标获得其韧性上限25%层数的坚韧。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: Starlight Dragon",
+      "source_value": "Starlight Dragon",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "25",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "巨星登场",
+      "description_en": "Before turn start, all targets on both sides gain Fortitude stacks equal to 25% of their Toughness cap.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17805_004"
+    },
+    {
+      "id": "talent_086",
+      "name_en": "Unique",
+      "name_cn": "独一无二",
+      "effect_en": "Deal +15 Total DMG to the last remaining target; on the first turn, all enemies are treated as the last remaining target.",
+      "effect_cn": "对仅存目标造成全部伤害+15，首回合敌方全体目标视为仅存目标。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Exclusive",
+      "source_label": "Exclusive (Idol Grand Magician)",
+      "source_value": "M13305_001",
+      "exclusive_name": "Idol Grand Magician",
+      "exclusive_name_cn": "偶像魔术大师",
+      "icon": "assets/icons/RoleCard/MD13305_001.png",
+      "tags": [],
+      "tier_values": {
+        "Orange": [
+          "15",
+          "0",
+          "0"
+        ]
+      },
+      "name_source": "独一无二",
+      "description_en": "Deal +15 Total DMG to the last remaining target; on the first turn, all enemies are treated as the last remaining target.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF01025_001"
+    },
+    {
+      "id": "talent_087",
+      "name_en": "Wholehearted Devotion",
+      "name_cn": "全心奉献",
+      "effect_en": "On the first turn, self's single-hit skill damage +25; if the target is the last remaining one, single-hit skill damage additionally +25.",
+      "effect_cn": "首回合自身造成单段技能伤害+25，如果目标仅存则造成单段技能伤害额外+25。",
+      "tiers": [
+        "Orange"
+      ],
+      "source_cat": "Race",
+      "source_label": "Race: Dancing Rabbit",
+      "source_value": "Dancing Rabbit",
+      "exclusive_name": "",
+      "exclusive_name_cn": "",
+      "icon": "",
+      "tags": [
+        "Single-hit",
+        "单段技能"
+      ],
+      "tier_values": {
+        "Orange": [
+          "25",
+          "25",
+          "0"
+        ]
+      },
+      "name_source": "全心奉献",
+      "description_en": "On the first turn, self's single-hit skill damage +25; if the target is the last remaining one, single-hit skill damage additionally +25.",
+      "rank": "Orange",
+      "origin": "gomg-wiki-search-index",
+      "legacy_source_id": "TF17705_004"
     }
   ],
   "skills": [
@@ -21228,6 +22775,18 @@
         "ST",
         "Multi-Hit",
         "Conditional"
+      ]
+    },
+    {
+      "id": "M12211_001",
+      "name": "Desert Dancer",
+      "skill": "Secret Cheer",
+      "desc": "Desert Dancer secretly cheers herself on, restoring {2} HP and gaining {3} stacks of Fortitude. She also immediately performs {4} extra actions. The first time this skill is cast each turn, her Follow-Up damage +{5}%.",
+      "tags": [
+        "No-Damage",
+        "Heal",
+        "Mana-Gen",
+        "Follow-Up"
       ]
     },
     {
@@ -21408,7 +22967,7 @@
       "id": "M41301_000",
       "name": "Ghost Captain",
       "skill": "Fatal Performance",
-      "desc": "Controls flying blades to pierce confused enemies. Targets the enemy with highest ATK first. Deals {1} hits of {2} DMG, applying {3} stacks of Lure per hit. Gains HP equal to stacks applied.",
+      "desc": "Controls flying blades to pierce confused enemies. Targets the enemy with highest ATK first. Deals {1} hits of {2} DMG, applying {3} stacks of Taunt per hit. Gains HP equal to stacks applied.",
       "tags": [
         "ST",
         "Multi-Hit",
@@ -21459,6 +23018,15 @@
       ]
     },
     {
+      "id": "M13305_001",
+      "name": "Grand Magician",
+      "skill": "Heart Bombardment",
+      "desc": "Magician throws a giant heart, dealing {2} DMG to all enemies and granting {3} stacks of Fortitude to all targets on both sides. When all allied or all enemy targets have high Toughness, this attack's damage +{4}% respectively, and attack count against the last remaining target +{5}.",
+      "tags": [
+        "AoE"
+      ]
+    },
+    {
       "id": "M12301",
       "name": "Harpy Princess",
       "skill": "Feather Storm",
@@ -21478,6 +23046,15 @@
         "AoE",
         "Follow-Up",
         "Debuff",
+        "Conditional"
+      ]
+    },
+    {
+      "id": "M52302",
+      "name": "Heartstring Messenger",
+      "skill": "Heartstring Sense",
+      "desc": "Heartstring Messenger fires shining heart arrows, restoring {1} times {2} HP to self and consuming all current Toughness. For every {4} Toughness lost this time, Basic DMG dealt this turn +1. If at least {5} Toughness is lost this time, next Basic Attack targets +{6}.",
+      "tags": [
         "Conditional"
       ]
     },
@@ -21553,7 +23130,7 @@
       "id": "M14303",
       "name": "Isekai Wanderer",
       "skill": "Bugfix",
-      "desc": "Pulls out a massive syringe to repair damage. Targets the most injured ally first. Restores {2} HP. If the target has Weakness exposed / high HP / debuffs, grants {3} stacks of Sturdy / Shield / Cleanse respectively.",
+      "desc": "Isekai Traveler pulls out a massive syringe to repair damage, prioritizing the most injured ally and restoring {2} HP. If the target has Weakness exposed, high HP, or debuffs, it gains {3} stacks of Fortitude, Reversal, and Cleanse respectively. For each of the three conditions not met this time, the target gains {4} Mana.",
       "tags": [
         "Ally-Target",
         "No-Damage",
@@ -21707,6 +23284,13 @@
       ]
     },
     {
+      "id": "M11302_001",
+      "name": "Shadow Dragoness",
+      "skill": "—",
+      "desc": "",
+      "tags": []
+    },
+    {
       "id": "M12209",
       "name": "Silent Hunter",
       "skill": "Venom Sting",
@@ -21783,12 +23367,11 @@
       "id": "M52301",
       "name": "Stellar Archer",
       "skill": "Stellar Blessing",
-      "desc": "Summons countless spectral arms. Restores {2} HP, gains +{4} Follow-Up attacks, and reduces Action Mana by {5}.",
+      "desc": "Summons countless spectral arms. Restores {2} HP, gains +{4} Follow-Up attacks and +{5} Attack Range, but Action Mana -{6}.",
       "tags": [
         "Self",
         "No-Damage",
         "Heal",
-        "Mana-Gen",
         "Follow-Up",
         "Self-Buff"
       ]
@@ -22039,6 +23622,17 @@
       ]
     },
     {
+      "id": "M14207_000",
+      "name": "Botanist",
+      "skill": "Joyful Melody",
+      "desc": "Botanist plays a cheerful tune, restoring {2} HP to all allies and granting them {3} stacks of Fortitude. If targets have high Toughness, they gain {4} Mana.",
+      "tags": [
+        "Ally-Target",
+        "No-Damage",
+        "Heal"
+      ]
+    },
+    {
       "id": "M22201",
       "name": "Boulder Gunner",
       "skill": "Piercing Shot",
@@ -22196,7 +23790,7 @@
       "id": "M41201",
       "name": "Ghost Mate",
       "skill": "Vicious Roar",
-      "desc": "Roars with magical power. Deals {2} DMG to all enemies and applies {3} stacks of Lure.",
+      "desc": "Roars with magical power. Deals {2} DMG to all enemies and applies {3} stacks of Taunt.",
       "tags": [
         "AoE",
         "Debuff",
@@ -22321,6 +23915,15 @@
       ]
     },
     {
+      "id": "M13205_000",
+      "name": "Jungle Hunter",
+      "skill": "Fortitude Shock",
+      "desc": "Jungle Hunter strikes the drum to send shockwaves, prioritizing front-row enemies, dealing {2} DMG, and gaining {3} stacks of Fortitude. For every {4} stacks of Fortitude gained this battle, this attack's damage +{5}.",
+      "tags": [
+        "Conditional"
+      ]
+    },
+    {
       "id": "M11204",
       "name": "Legion Cavalry",
       "skill": "Fearless Charge",
@@ -22389,7 +23992,7 @@
       "id": "M13204",
       "name": "Magic Attendant",
       "skill": "Card Scatter",
-      "desc": "Throws cards to mislead. Targets the back enemy first. Deals {1} hits of {2} DMG and applies {3} stacks of Lure.",
+      "desc": "Throws cards to mislead. Targets the back enemy first. Deals {1} hits of {2} DMG and applies {3} stacks of Taunt.",
       "tags": [
         "ST",
         "Multi-Hit",
@@ -23517,7 +25120,7 @@
     }
   ],
   "skill_source": "https://gomg-wiki.pages.dev/search-unit",
-  "skill_count": 224,
+  "skill_count": 230,
   "unit_source": "https://gomg-wiki.pages.dev/search-unit",
   "notes": [
     "Characters are refreshed from the full GOMG Wiki Search · Units dataset.",
