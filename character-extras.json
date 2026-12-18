@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "source": "https://gomg-wiki.pages.dev/",
-  "exportedAt": "2026-12-17T02:54:51.800187+00:00",
-  "profilesFound": 224,
-  "profilesRead": 224,
+  "exportedAt": "2026-12-18T01:50:39.555599+00:00",
+  "profilesFound": 230,
+  "profilesRead": 230,
   "failed": [],
-  "count": 224,
+  "count": 230,
   "data": [
     {
       "stem": "standard-b-academy-apprentice",
@@ -584,6 +584,42 @@
       }
     },
     {
+      "stem": "alter-a-idol-botanist",
+      "character_id": "",
+      "character": "Botanist",
+      "base_name": "Botanist",
+      "variant": "",
+      "icon": "https://gomg-wiki.pages.dev/assets/icons/Header/M14207_000.png",
+      "profile": "https://gomg-wiki.pages.dev/units/alter-a-idol-botanist.html",
+      "trait": {
+        "name": "Placid",
+        "id": "BD10515_000",
+        "unlock": "UnlockStar 3",
+        "effect": [
+          "[Gain] After applying Fortitude , the target gains 4 HP.",
+          "(Value0=4.)"
+        ]
+      },
+      "title": {
+        "name": "Mobilizer",
+        "id": "BD51069",
+        "unlock": "UnlockStar 4",
+        "effect": [
+          "[Buff] Before the turn begins, all allied targets gain 8 stack (s) of Fortitude .",
+          "(Value0=8.)"
+        ]
+      },
+      "perk": {
+        "name": "Soul comfort",
+        "id": "BD40946_000",
+        "unlock": "UnlockStar 5",
+        "effect": [
+          "[Buff] When dealing Fortitude , every 10 Toughness damage the target takes grants it + 1 Fortitude stacks this time.",
+          "(Value0=10, Value1=1.)"
+        ]
+      }
+    },
+    {
       "stem": "standard-a-botanist",
       "character_id": "char_084",
       "character": "Botanist (Standard)",
@@ -1156,6 +1192,42 @@
         "effect": [
           "[Buff] Gain + 6 Soothe stacks at turn start.",
           "(Value0=6.)"
+        ]
+      }
+    },
+    {
+      "stem": "alter-s-idol-desert-dancer",
+      "character_id": "",
+      "character": "Desert Dancer",
+      "base_name": "Desert Dancer",
+      "variant": "",
+      "icon": "https://gomg-wiki.pages.dev/assets/icons/Header/M12211_001.png",
+      "profile": "https://gomg-wiki.pages.dev/units/alter-s-idol-desert-dancer.html",
+      "trait": {
+        "name": "Upbeat",
+        "id": "BD10531_001",
+        "unlock": "UnlockStar 3",
+        "effect": [
+          "[Follow-Up] After casting a healing skill, this turn Basic Attack targets + 1 and Follow-Ups are guaranteed, but can cast at most 1 skill(s) per turn.",
+          "(Value0=1, Value1=1.)"
+        ]
+      },
+      "title": {
+        "name": "Diligent One",
+        "id": "BD51071",
+        "unlock": "UnlockStar 4",
+        "effect": [
+          "[Buff] After attacking, grant yourself 6 stack (s) of Fortitude .",
+          "(Value0=6.)"
+        ]
+      },
+      "perk": {
+        "name": "Active performance",
+        "id": "BD40962_001",
+        "unlock": "UnlockStar 5",
+        "effect": [
+          "[Action] Every cumulative 100 stacks of Fortitude inflicted on self causes self to immediately take 1 Extra Action(s) that cannot gain Fortitude .",
+          "(Value0=100, Value1=1.)"
         ]
       }
     },
@@ -3176,6 +3248,42 @@
       }
     },
     {
+      "stem": "alter-s-idol-grand-magician",
+      "character_id": "",
+      "character": "Grand Magician",
+      "base_name": "Grand Magician",
+      "variant": "",
+      "icon": "https://gomg-wiki.pages.dev/assets/icons/Header/M13305_001.png",
+      "profile": "https://gomg-wiki.pages.dev/units/alter-s-idol-grand-magician.html",
+      "trait": {
+        "name": "Meticulous",
+        "id": "BD10517_001",
+        "unlock": "UnlockStar 3",
+        "effect": [
+          "[Increased Damage] Before the action begins, each allied target with high Toughness increases this unit's Skill damage by 1 .",
+          "(Value0=1.)"
+        ]
+      },
+      "title": {
+        "name": "Mobilizer",
+        "id": "BD51069",
+        "unlock": "UnlockStar 4",
+        "effect": [
+          "[Buff] Before the turn begins, all allied targets gain 8 stack (s) of Fortitude .",
+          "(Value0=8.)"
+        ]
+      },
+      "perk": {
+        "name": "Face it with sincerity",
+        "id": "BD40948_001",
+        "unlock": "UnlockStar 5",
+        "effect": [
+          "[Skill] Deals single-hit Skill attacks + 2 times to the only remaining enemy target.",
+          "(Value0=2.)"
+        ]
+      }
+    },
+    {
       "stem": "standard-s-grand-magician",
       "character_id": "char_023",
       "character": "Grand Magician (Standard)",
@@ -3316,6 +3424,42 @@
         "effect": [
           "[Skill] + 1 multi-hit skill hits.",
           "(Value0=1.)"
+        ]
+      }
+    },
+    {
+      "stem": "standard-s-heartstring-messenger",
+      "character_id": "",
+      "character": "Heartstring Messenger",
+      "base_name": "Heartstring Messenger",
+      "variant": "",
+      "icon": "https://gomg-wiki.pages.dev/assets/icons/Header/M52302.png",
+      "profile": "https://gomg-wiki.pages.dev/units/standard-s-heartstring-messenger.html",
+      "trait": {
+        "name": "Insecure",
+        "id": "BD10574",
+        "unlock": "UnlockStar 3",
+        "effect": [
+          "[Increased Damage] Every 1 Follow-Up count increases own Normal damage by 20 , but cannot perform Follow-Up.",
+          "(Value0=1, Value1=20.)"
+        ]
+      },
+      "title": {
+        "name": "Diligent One",
+        "id": "BD51071",
+        "unlock": "UnlockStar 4",
+        "effect": [
+          "[Buff] After attacking, grant yourself 6 stack (s) of Fortitude .",
+          "(Value0=6.)"
+        ]
+      },
+      "perk": {
+        "name": "Wholeheartedly",
+        "id": "BD41008",
+        "unlock": "UnlockStar 5",
+        "effect": [
+          "[Debuff] Deals Normal damage + 100 %, and deals an additional + 100 % Normal damage to the only remaining target.",
+          "(Value0=100, Value1=100.)"
         ]
       }
     },
@@ -3568,6 +3712,42 @@
         "effect": [
           "[Buff] Take - 1 basic DMG per 15 stacks of Thorns .",
           "(Value0=15, Value1=1.)"
+        ]
+      }
+    },
+    {
+      "stem": "alter-a-idol-jungle-hunter",
+      "character_id": "",
+      "character": "Jungle Hunter",
+      "base_name": "Jungle Hunter",
+      "variant": "",
+      "icon": "https://gomg-wiki.pages.dev/assets/icons/Header/M13205_000.png",
+      "profile": "https://gomg-wiki.pages.dev/units/alter-a-idol-jungle-hunter.html",
+      "trait": {
+        "name": "Hasty",
+        "id": "BD10512_000",
+        "unlock": "UnlockStar 3",
+        "effect": [
+          "[DMG Boost] When at max Toughness , increases Total DMG dealt by 6 .",
+          "(Value0=6.)"
+        ]
+      },
+      "title": {
+        "name": "Brave",
+        "id": "BD51070",
+        "unlock": "UnlockStar 4",
+        "effect": [
+          "[Buff] After being attacked, gain 4 stack (s) of Fortitude .",
+          "(Value0=4.)"
+        ]
+      },
+      "perk": {
+        "name": "It gets better and better",
+        "id": "BD40943_000",
+        "unlock": "UnlockStar 5",
+        "effect": [
+          "[Obtain] When gaining Toughness , gain 1 Mana for every 10 points.",
+          "(Value0=10, Value1=1.)"
         ]
       }
     },
@@ -4610,7 +4790,7 @@
         "id": "BD40945",
         "unlock": "UnlockStar 5",
         "effect": [
-          "[CN: 【增伤】目标每拥有 15 层诱导使自身对其造成技能伤害+ 1 。]",
+          "[DMG+] Deal + 1 skill DMG per 15 stacks of Taunt on target.",
           "(Value0=15, Value1=1.)"
         ]
       }
@@ -4826,7 +5006,7 @@
         "id": "BD40960",
         "unlock": "UnlockStar 5",
         "effect": [
-          "[CN: 【增益】战斗开始前使自身失去全部韧性],[CN: 并获得等量层数的成长。]",
+          "[Gain] Lose all Toughness at battle start and gain Growth stacks equal to lost amount.",
           "(Value0=0.)"
         ]
       }
@@ -5516,6 +5696,42 @@
       }
     },
     {
+      "stem": "alter-s-idol-shadow-dragoness",
+      "character_id": "",
+      "character": "Shadow Dragoness",
+      "base_name": "Shadow Dragoness",
+      "variant": "",
+      "icon": "https://gomg-wiki.pages.dev/assets/icons/Header/M11302_001.png",
+      "profile": "https://gomg-wiki.pages.dev/units/alter-s-idol-shadow-dragoness.html",
+      "trait": {
+        "name": "Majestic",
+        "id": "BD10516_001",
+        "unlock": "UnlockStar 3",
+        "effect": [
+          "[Attribute] After inflicting Fortitude , reduces the enemy target's SPD by 2 .",
+          "(Value0=2.)"
+        ]
+      },
+      "title": {
+        "name": "Brave",
+        "id": "BD51070",
+        "unlock": "UnlockStar 4",
+        "effect": [
+          "[Buff] After being attacked, gain 4 stack (s) of Fortitude .",
+          "(Value0=4.)"
+        ]
+      },
+      "perk": {
+        "name": "Starlight shines",
+        "id": "BD40947_001",
+        "unlock": "UnlockStar 5",
+        "effect": [
+          "[Action] After inflicting Fortitude on enemy targets 10 times, other allied targets gain + 1 Extra Action(s) this turn, up to 1 time(s) per turn.",
+          "(Value0=10, Value1=1, Value2=1.)"
+        ]
+      }
+    },
+    {
       "stem": "standard-s-shadow-dragoness",
       "character_id": "char_006",
       "character": "Shadow Dragoness (Standard)",
@@ -5672,8 +5888,8 @@
         "id": "BD10572_000",
         "unlock": "UnlockStar 3",
         "effect": [
-          "[Special] Gain + 1 Attack Range at turn start.",
-          "(Value0=1.)"
+          "[Special] Gain + 2 Attack Range at turn start.",
+          "(Value0=2.)"
         ]
       },
       "title": {
@@ -6914,7 +7130,7 @@
         "id": "BD40960_000",
         "unlock": "UnlockStar 5",
         "effect": [
-          "[CN: 【增伤】每回合首次释放技能时造成伤害+ 200 %],[CN: 但释放技能后本回合无法进行额外行动。]",
+          "[DMG+] Deal + 200 % DMG on the first skill cast each turn, but cannot take extra actions this turn after casting skill.",
           "(Value0=200.)"
         ]
       }
@@ -7508,7 +7724,7 @@
         "id": "BD10560",
         "unlock": "UnlockStar 3",
         "effect": [
-          "[CN: 【属性】每 10 点魔力上限使自身行动回魔+ 1 。]",
+          "[Gain] + 1 Action Mana per 10 Max Mana .",
           "(Value0=10, Value1=1.)"
         ]
       },
@@ -7562,7 +7778,7 @@
         "id": "BD40997",
         "unlock": "UnlockStar 5",
         "effect": [
-          "[CN: 【增益】友方全体目标反伤生效限制+ 10 %。]",
+          "[Buff] All allies' Thorns effect cap + 10 %.",
           "(Value0=10.)"
         ]
       }
