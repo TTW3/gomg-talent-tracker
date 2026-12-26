@@ -1,11 +1,20 @@
 {
   "schema_version": 1,
   "source": "https://gomg-wiki.pages.dev/",
-  "exportedAt": "2026-12-25T02:49:16.873086+00:00",
-  "profilesFound": 230,
+  "exportedAt": "2026-12-26T02:41:09.091577+00:00",
+  "profilesFound": 232,
   "profilesRead": 230,
-  "failed": [],
-  "count": 230,
+  "failed": [
+    {
+      "url": "https://gomg-wiki.pages.dev/units/skill-index.html",
+      "error": "one or more Trait/Title/Perk sections could not be parsed"
+    },
+    {
+      "url": "https://gomg-wiki.pages.dev/units/support-index.html",
+      "error": "one or more Trait/Title/Perk sections could not be parsed"
+    }
+  ],
+  "count": 231,
   "data": [
     {
       "stem": "standard-b-academy-apprentice",
@@ -1474,7 +1483,7 @@
         ]
       },
       "perk": {
-        "name": "Sand Tempest",
+        "name": "Sandstorm",
         "id": "BD40969",
         "unlock": "UnlockStar 5",
         "effect": [
@@ -1865,7 +1874,7 @@
         "id": "BD51035",
         "unlock": "UnlockStar 4",
         "effect": [
-          "[Count] + 2 ally count.",
+          "[Count] + 2 Ally count.",
           "(Value0=2.)"
         ]
       },
@@ -4385,7 +4394,7 @@
         "id": "BD51035",
         "unlock": "UnlockStar 4",
         "effect": [
-          "[Count] + 2 ally count.",
+          "[Count] + 2 Ally count.",
           "(Value0=2.)"
         ]
       },
@@ -6740,6 +6749,42 @@
       }
     },
     {
+      "stem": "alter-s-immortal-stellar-archer",
+      "character_id": "",
+      "character": "Stellar Archer",
+      "base_name": "Stellar Archer",
+      "variant": "",
+      "icon": "https://gomg-wiki.pages.dev/assets/icons/Header/M52301_000.png",
+      "profile": "https://gomg-wiki.pages.dev/units/alter-s-immortal-stellar-archer.html",
+      "trait": {
+        "name": "Radiant",
+        "id": "BD10547_000",
+        "unlock": "UnlockStar 3",
+        "effect": [
+          "[Basic ATK] Deal + 2 Basic ATK DMG at action end.",
+          "(Value0=2.)"
+        ]
+      },
+      "title": {
+        "name": "Ascendant",
+        "id": "BD51059",
+        "unlock": "UnlockStar 4",
+        "effect": [
+          "[Stat] + 10 max HP at action end.",
+          "(Value0=10.)"
+        ]
+      },
+      "perk": {
+        "name": "Sword Soul",
+        "id": "BD40978_000",
+        "unlock": "UnlockStar 5",
+        "effect": [
+          "[DMG+] Deal+ 50 % total DMG during Extra Actions.",
+          "(Value0=50.)"
+        ]
+      }
+    },
+    {
       "stem": "standard-s-stellar-archer",
       "character_id": "char_016",
       "character": "Stellar Archer (Standard)",
@@ -7486,7 +7531,7 @@
         ]
       },
       "perk": {
-        "name": "Water Absorb",
+        "name": "Aqua Siphon",
         "id": "BD40971",
         "unlock": "UnlockStar 5",
         "effect": [
