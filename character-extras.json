@@ -1,10 +1,14 @@
 {
   "schema_version": 1,
   "source": "https://gomg-wiki.pages.dev/",
-  "exportedAt": "2027-01-01T03:22:04.036218+00:00",
+  "exportedAt": "2027-01-02T02:58:53.259563+00:00",
   "profilesFound": 232,
-  "profilesRead": 230,
+  "profilesRead": 229,
   "failed": [
+    {
+      "url": "https://gomg-wiki.pages.dev/units/alter-c-frostbound-bee-hunter.html",
+      "error": "HTTPSConnectionPool(host='gomg-wiki.pages.dev', port=443): Read timed out. (read timeout=25)"
+    },
     {
       "url": "https://gomg-wiki.pages.dev/units/skill-index.html",
       "error": "one or more Trait/Title/Perk sections could not be parsed"
